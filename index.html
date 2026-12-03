@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="TECHVERSE — exploring technology, programming, AI and innovation.">
+  <title>TECHVERSE | Technology & Innovation</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">TECH<span>VERSE.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#explore">Explore</a>
+        <a href="#projects">Projects</a><a href="#news">News</a><a href="#reviews">Reviews</a><a href="#quiz">Quiz</a><a href="#contact">Contact</a><a href="#admin">Admin</a>
+      </div>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle colour theme">☀</button>
+        <button id="installBtn" class="install-btn" hidden>Install app</button>
+        <button id="menuToggle" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO THE FUTURE</p>
+        <h1>Discover. Learn.<br><span>Innovate.</span></h1>
+        <p class="hero-text">A digital space dedicated to technology, programming, artificial intelligence and the innovations shaping our world.</p>
+        <div class="hero-buttons">
+          <a href="#explore" class="btn primary">Explore technology →</a>
+          <a href="#about" class="btn secondary">Discover more</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>06+</strong><small>Tech areas</small></div>
+          <div><strong>03</strong><small>Project ideas</small></div>
+          <div><strong>∞</strong><small>Possibilities</small></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="TECHVERSE technology illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="tech-circle">TV</div>
+        <div class="floating-card card-one">⌘ Coding</div>
+        <div class="floating-card card-two">◈ Innovation</div>
+        <div class="floating-card card-three">◎ Technology</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">MY PASSION</p><h2>About My Interest</h2></div>
+      <div class="about-content">
+        <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900"
+                         alt="People working together on technology">
+                </div>
+        <div class="about-text">
+          <h3>Technology is more than just machines.</h3>
+          <p>My interest in technology comes from wanting to understand how digital systems work and how they can solve real-world problems.</p>
+          <p>I enjoy learning about software development, artificial intelligence, computer networks and cybersecurity. I am especially interested in how innovation can transform education, business, communication and everyday activities.</p>
+          <p>Through TECHVERSE, I aim to share knowledge, explore new ideas and inspire people to appreciate the opportunities created by technology.</p>
+          <a href="#explore" class="text-link">Explore my interests →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading"><p class="eyebrow">EXPLORE THE DIGITAL WORLD</p><h2>Technology Hub</h2><p>Discover technologies changing our world.</p></div>
+      <div class="search-container"><input id="searchInput" type="search" placeholder="Search technology topics..." aria-label="Search topics"><button id="searchBtn">Search</button></div>
+      <div class="tech-grid" id="techGrid">
+        <article class="tech-card" data-name="artificial intelligence ai"><div class="card-icon">🤖</div><h3>Artificial Intelligence</h3><p>AI enables computers to perform tasks that normally require human intelligence, including learning and problem-solving.</p><span class="tag">Future technology</span></article>
+        <article class="tech-card" data-name="programming coding software"><div class="card-icon">💻</div><h3>Programming</h3><p>Programming uses instructions that allow computers to perform tasks and run useful applications.</p><span class="tag">Software development</span></article>
+        <article class="tech-card" data-name="cybersecurity security"><div class="card-icon">🔐</div><h3>Cybersecurity</h3><p>Cybersecurity helps protect computers, networks and information against unauthorized access and digital attacks.</p><span class="tag">Digital protection</span></article>
+        <article class="tech-card" data-name="networking internet communication"><div class="card-icon">🌐</div><h3>Computer Networking</h3><p>Networking connects computers and devices so they can exchange information around the world.</p><span class="tag">Connectivity</span></article>
+        <article class="tech-card" data-name="cloud computing storage"><div class="card-icon">☁️</div><h3>Cloud Computing</h3><p>Cloud computing provides computing resources, applications and storage through the internet.</p><span class="tag">Modern infrastructure</span></article>
+        <article class="tech-card" data-name="internet of things iot"><div class="card-icon">📡</div><h3>Internet of Things</h3><p>IoT connects physical devices to the internet so they can collect and exchange data.</p><span class="tag">Smart technology</span></article>
+      </div>
+      <p id="noResults" class="no-results" hidden>No matching technology topics found.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">CREATIVITY IN ACTION</p><h2>My Technology Projects</h2><p>Systems I have explored or plan to develop.</p></div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card"><div class="project-number">01</div><h3>Bank Management System</h3><p>A software application concept for managing customer accounts, deposits, withdrawals and transactions.</p><span>Python · Database</span><div class="demo-actions"><button class="btn secondary" data-demo="bank">Try live demo</button></div></article>
+        <article class="project-card"><div class="project-number">02</div><h3>Device Tracking System</h3><p>A location-based system concept for displaying registered devices on a map, with appropriate user permission.</p><span>JavaScript · Maps</span><div class="demo-actions"><button class="btn secondary" data-demo="tracker">Try live demo</button></div></article>
+        <article class="project-card"><div class="project-number">03</div><h3>Internet Speed Checker</h3><p>A web application concept that helps users understand their internet connection performance.</p><span>HTML · CSS · JavaScript</span><div class="demo-actions"><button class="btn secondary" data-demo="speed">Try live demo</button></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="news"><div class="section-heading"><p class="eyebrow">WHAT'S HAPPENING</p><h2>Technology News</h2><p>Curated briefings, with links to the original publishers.</p></div><div class="news-grid" id="newsGrid"><article class="news-card"><span class="tag">AI · Briefing</span><h3>AI tools are changing how people build software</h3><p>Explore how coding assistants can speed up routine work while developers remain responsible for reviewing the result.</p><a href="https://www.technologyreview.com/topic/artificial-intelligence/" target="_blank" rel="noopener">Read AI coverage ↗</a></article><article class="news-card"><span class="tag">Security · Briefing</span><h3>Practical habits still matter for online safety</h3><p>Strong unique passwords, software updates and multi-factor authentication remain useful defenses for everyday accounts.</p><a href="https://www.cisa.gov/news-events/news" target="_blank" rel="noopener">Read security updates ↗</a></article><article class="news-card"><span class="tag">Innovation · Briefing</span><h3>New ideas keep expanding access to technology</h3><p>Follow research and product developments across computing, connectivity and emerging technologies.</p><a href="https://www.sciencedaily.com/news/computers_math/technology/" target="_blank" rel="noopener">Read technology news ↗</a></article></div></section>
+
+    <section class="section" id="reviews">
+      <div class="section-heading"><p class="eyebrow">COMMUNITY FEEDBACK</p><h2>Visitor Reviews</h2><p>Sample reviews are shown below as design examples. Replace them with genuine feedback before presenting them as customer testimonials.</p></div>
+      <div class="review-grid" id="reviewList">
+        <article class="review-card sample-review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“The layout is clean and the technology topics are easy to explore.”</p><strong>Demo visitor</strong><small>Sample review · Not a verified customer</small></article>
+        <article class="review-card sample-review"><div class="stars" aria-label="4 out of 5 stars">★★★★☆</div><p>“I like the interactive features and the simple navigation.”</p><strong>Demo visitor</strong><small>Sample review · Not a verified customer</small></article>
+        <article class="review-card sample-review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“A useful showcase of different areas of modern technology.”</p><strong>Demo visitor</strong><small>Sample review · Not a verified customer</small></article>
+      </div>
+      <div class="review-form-wrap">
+        <h3>Leave a review</h3>
+        <p class="muted" id="reviewStorageNote">Connect the shared database to publish reviews for everyone. Until then, reviews stay on this device.</p>
+        <form id="reviewForm" class="review-form">
+          <input id="reviewName" type="text" placeholder="Your name" maxlength="45" required>
+          <select id="reviewRating" required aria-label="Choose a star rating"><option value="5">★★★★★ - Excellent</option><option value="4">★★★★ - Very good</option><option value="3">★★★ - Good</option><option value="2">★★ - Fair</option><option value="1">★ - Needs improvement</option></select>
+          <textarea id="reviewText" rows="3" maxlength="400" placeholder="Write your feedback..." required></textarea>
+          <button class="btn primary" type="submit">Submit review</button>
+          <p id="reviewMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="quiz-box">
+        <p class="eyebrow">TEST YOUR KNOWLEDGE</p><h2>Technology Challenge</h2>
+        <p class="muted">Choose a level, race the clock, build a streak and compare your best score on this device.</p><div class="quiz-controls"><label>Difficulty <select id="quizLevel"><option value="easy">Starter</option><option value="medium" selected>Explorer</option><option value="hard">Expert</option></select></label><label>Time per question <select id="quizTimer"><option value="20">20 seconds</option><option value="15" selected>15 seconds</option><option value="10">10 seconds</option></select></label><span id="quizClock" aria-live="polite">15s</span></div>
+        <div id="quizContent"><h3 id="question">Question will appear here</h3><div id="answerButtons" class="answer-buttons"></div><p id="quizFeedback" role="status"></p><button id="nextQuestion" class="btn primary" hidden>Next question →</button></div>
+        <div id="quizResult" hidden><h3>Your final score</h3><p id="scoreText"></p><button id="restartQuiz" class="btn primary">Try again</button></div>
+      </div>
+    </section>
+
+    <section class="section" id="newsletter"><div class="newsletter-box"><div><p class="eyebrow">THE TECHVERSE BRIEF</p><h2>Get the next update</h2><p class="muted">Occasional technology news and project notes. Unsubscribe any time.</p></div><form id="newsletterForm"><input id="newsletterEmail" type="email" placeholder="Your email address" required><button class="btn primary">Subscribe</button><p id="newsletterMessage" role="status"></p></form></div></section>
+
+    <section class="section" id="admin"><div class="section-heading"><p class="eyebrow">SITE MANAGEMENT</p><h2>Admin dashboard</h2><p>Sign in to review submissions, manage news and projects, and view traffic.</p></div><div class="admin-box"><form id="adminLogin" class="admin-login"><input id="adminEmail" type="email" placeholder="Admin email" required><input id="adminPassword" type="password" placeholder="Password" required><button class="btn primary">Sign in</button><p id="adminMessage" role="status"></p></form><div id="adminPanel" hidden><div class="admin-top"><strong>Dashboard</strong><button class="btn secondary" id="adminLogout">Sign out</button></div><div class="admin-stats" id="adminStats"></div><h3>Pending reviews</h3><div id="pendingReviews"></div><h3>Newsletter subscribers</h3><div id="subscriberList"></div><form id="newsForm" class="admin-compose"><h3>Publish a news card</h3><input id="newsTitle" placeholder="Headline" required><input id="newsCategory" placeholder="Category (e.g. AI)" required><textarea id="newsSummary" placeholder="Short summary" required></textarea><input id="newsUrl" type="url" placeholder="Source URL" required><button class="btn primary">Publish news</button></form></div></div></section>
+
+    <section class="section" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Get In Touch</h2><p>Have a question or an interesting technology idea? Contact me.</p></div>
+      <div class="contact-layout">
+        <div class="social-panel">
+          <h3>Connect with me</h3>
+          <a class="social-link whatsapp" href="https://wa.me/254708714439" target="_blank" rel="noopener"> <span>◉</span><div><strong>WhatsApp</strong><small>0708714439</small></div><b>↗</b></a>
+          <a class="social-link instagram" href="https://www.instagram.com/justerror35/" target="_blank" rel="noopener"><span>◎</span><div><strong>Instagram</strong><small>@justerror35</small></div><b>↗</b></a>
+          <a class="social-link tiktok" href="https://www.tiktok.com/@just.error51" target="_blank" rel="noopener"><span>♪</span><div><strong>TikTok</strong><small>@just.error51</small></div><b>↗</b></a>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="visitorName" placeholder="Your full name" required>
+          <input type="email" id="visitorEmail" placeholder="Your email address" required>
+          <textarea id="visitorMessage" placeholder="Write your message here..." rows="5" required></textarea>
+          <button type="submit" class="btn primary">Prepare WhatsApp message →</button>
+          <p id="formMessage" role="status"></p>
+          <small class="muted">This opens WhatsApp with your message; it does not send it automatically.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">TECH<span>VERSE.</span></a>
+    <p>Exploring technology. Inspiring innovation. Building the future.</p>
+    <div class="footer-social"><a href="https://wa.me/254708714439" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/justerror35/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@just.error51" target="_blank" rel="noopener">TikTok</a><a href="#admin">Admin</a></div>
+    <p class="copyright">© 2026 TECHVERSE. Created as a Web Development assignment.</p>
+    <p class="offline-note" id="offlineStatus">Checking connection…</p>
+  </footer>
+  <dialog id="demoDialog" class="demo-dialog"><button class="dialog-close" id="closeDemo" aria-label="Close">×</button><div id="demoContent"></div></dialog>
+  <button class="chat-launch" id="chatLaunch" aria-label="Open TECHVERSE assistant">✦</button><section class="chat-panel" id="chatPanel" hidden><div class="chat-head"><strong>TECHVERSE assistant</strong><button id="chatClose" aria-label="Close assistant">×</button></div><div id="chatMessages" class="chat-messages"><p class="bot-message">Hi! Ask me about TECHVERSE, our projects or technology.</p></div><form id="chatForm"><input id="chatInput" placeholder="Ask a question…" required><button aria-label="Send">➤</button></form></section>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
